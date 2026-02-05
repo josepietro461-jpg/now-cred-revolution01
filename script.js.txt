@@ -1,0 +1,444 @@
+// Cálculo Preciso (Tabela Price)
+const taxa = 0.018; // 1,80%
+
+function calcular() {
+    const v = parseFloat(document.getElementById('vRange').value);
+    const p = parseInt(document.getElementById('pRange').value);
+    
+    // Cálculo da parcela
+    const parcela = v * (taxa * Math.pow(1 + taxa, p)) / (Math.pow(1 + taxa, p) - 1);
+
+    // Atualiza Displays
+    document.getElementById('vTxt').innerText = v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    document.getElementById('pTxt').innerText = p + " meses";
+    document.getElementById('resMeses').innerText = p;
+    document.getElementById('resValor').innerText = parcela.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }) + " *";
+}
+
+// Botão da História
+function toggleHistoria() {
+    const div = document.getElementById('historiaExpandida');
+    div.style.display = (div.style.display === 'block') ? 'none' : 'block';
+}
+
+// WhatsApp
+function irParaZap() {
+    const v = document.getElementById('vTxt').innerText;
+    const p = document.getElementById('pTxt').innerText;
+    const msg = encodeURIComponent(`Olá NowCred! Fiz uma simulação de ${v} em ${p} e quero contratar.`);
+    window.open(`https://wa.me/551438452305?text=${msg}`);
+}
+
+// Iniciar eventos
+document.getElementById('vRange').addEventListener('input', calcular);
+document.getElementById('pRange').addEventListener('input', calcular);
+calcular();
+
+const valInput = document.getElementById('rangeValor');
+const praInput = document.getElementById('rangePrazo');
+const valDisplay = document.getElementById('valDisplay');
+const praDisplay = document.getElementById('prazoDisplay');
+const resMeses = document.getElementById('resMeses');
+const resParcela = document.getElementById('resParcela');
+
+function atualizarSimulacao() {
+    let valor = parseFloat(valInput.value);
+    let prazo = parseInt(praInput.value);
+
+    valDisplay.innerText = valor.toLocaleString('pt-BR');
+    praDisplay.innerText = prazo;
+    resMeses.innerText = prazo;
+
+    // Cálculo fictício de exemplo (Valor * juros de 1.8% am)
+    let taxa = 0.0180;
+    let parcela = (valor * Math.pow(1 + taxa, prazo) * taxa) / (Math.pow(1 + taxa, prazo) - 1);
+
+    resParcela.innerText = parcela.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+valInput.addEventListener('input', atualizarSimulacao);
+praInput.addEventListener('input', atualizarSimulacao);
+
+function enviarSimulacao() {
+    // Pegando os valores atuais do simulador
+    const valor = document.getElementById('vDisplay').innerText;
+    const prazo = document.getElementById('pDisplay').innerText;
+    const parcela = document.getElementById('resParcela').innerText;
+
+    // Criando a mensagem personalizada
+    const mensagem = `Olá NowCred! 👋\n\nAcabei de fazer uma simulação no site e gostaria de contratar:\n\n` +
+                     `💰 *Valor:* ${valor}\n` +
+                     `📅 *Prazo:* ${prazo}\n` +
+                     `💵 *Parcelas de:* ${parcela}\n\n` +
+                     `Pode me ajudar com os próximos passos?`;
+
+    // Codificando para URL
+    const linkWhatsApp = `https://wa.me/551438452305?text=${encodeURIComponent(mensagem)}`;
+
+    // Feedback visual para o usuário (Melhora a experiência)
+    const btn = document.querySelector('.btn-principal');
+    btn.innerHTML = 'Enviando... <i class="fas fa-spinner fa-spin"></i>';
+    btn.style.background = '#25d366';
+
+    // Abre o WhatsApp após um pequeno delay
+    setTimeout(() => {
+        window.open(linkWhatsApp, '_blank');
+        btn.innerHTML = 'SOLICITAR AGORA <i class="fab fa-whatsapp"></i>';
+        btn.style.background = '#c5a040';
+    }, 800);
+}
+
+function animarAoScroll() {
+    const elementos = document.querySelectorAll('.revelar-esquerda, .revelar-direita, .revelar-subir');
+    
+    elementos.forEach((el) => {
+        const itemTopo = el.getBoundingClientRect().top;
+        const telaAltura = window.innerHeight * 0.85; // Dispara quando 85% do item entra na tela
+
+        if (itemTopo < telaAltura) {
+            el.classList.add('ativo');
+        }
+    });
+}
+
+// Escuta o evento de scroll
+window.addEventListener('scroll', animarAoScroll);
+
+// Dispara uma vez ao carregar para mostrar o que já está no topo
+window.addEventListener('load', animarAoScroll);
+
+window.addEventListener('load', () => {
+    const splash = document.getElementById('splash-screen');
+    const welcome = document.getElementById('welcome-message');
+
+    // Espera 2.5 segundos (tempo do carregamento + um pouco)
+    setTimeout(() => {
+        // Esconde o splash screen
+        splash.classList.add('splash-hidden');
+        
+        // Mostra a mensagem de Boas-vindas
+        welcome.classList.add('show-welcome');
+
+        // Remove a mensagem de boas-vindas após 3 segundos
+        setTimeout(() => {
+            welcome.classList.remove('show-welcome');
+        }, 3000);
+        
+    }, 2500);
+});
+
+// Função para remover o Splash
+function finalizarSplash() {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+
+    // Inicia a animação de saída
+    splash.classList.add('splash-out');
+
+    // Mostra o "Bem-vindo" após o logo sumir
+    setTimeout(() => {
+        alerta.classList.add('show-alert');
+        
+        // Esconde o alerta depois de 4 segundos
+        setTimeout(() => {
+            alerta.classList.remove('show-alert');
+        }, 4000);
+    }, 800);
+}
+
+// Executa após 3 segundos (tempo para ver a barra carregar)
+setTimeout(finalizarSplash, 3000);
+
+document.addEventListener("DOMContentLoaded", () => {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+
+    // O tempo total aqui é 1.8 segundos (Carregamento rápido)
+    setTimeout(() => {
+        splash.classList.add('splash-out');
+        
+        // Mostra o alerta de boas-vindas
+        setTimeout(() => {
+            alerta.classList.add('show-alert');
+            
+            // Remove o alerta sozinho depois de 3 segundos
+            setTimeout(() => {
+                alerta.classList.remove('show-alert');
+            }, 3000);
+        }, 400);
+
+    }, 1800); 
+});
+
+// Função que libera o site
+function liberarSite() {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+
+    // 1. Faz o splash sumir
+    splash.classList.add('splash-out');
+    
+    // 2. Mostra o Bem-vindo
+    setTimeout(() => {
+        alerta.classList.add('show-alert');
+        setTimeout(() => alerta.classList.remove('show-alert'), 3000);
+    }, 500);
+
+    // 3. Remove o splash do HTML para não pesar
+    setTimeout(() => splash.style.display = 'none', 1000);
+}
+
+// Força a execução após 1.5 segundos, idependente de qualquer erro
+setTimeout(liberarSite, 1800);
+
+function iniciarSite() {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+
+    // 1. Faz o splash sumir para revelar o site
+    splash.classList.add('splash-sumir');
+
+    // 2. Mostra a mensagem de boas-vindas no topo do site principal
+    setTimeout(() => {
+        alerta.classList.add('show-alert');
+        setTimeout(() => {
+            alerta.classList.remove('show-alert');
+        }, 3000);
+    }, 500);
+
+    // 3. Deleta o splash do código para não travar o uso do site
+    setTimeout(() => {
+        splash.style.display = 'none';
+    }, 1000);
+}
+
+// O site será liberado exatamente 2 segundos após carregar
+window.addEventListener('load', () => {
+    setTimeout(iniciarSite, 2000);
+});
+
+// Segurança: Se o site demorar a carregar, força a entrada em 3 segundos
+setTimeout(() => {
+    if (document.getElementById('splash-screen').style.display !== 'none') {
+        iniciarSite();
+    }
+}, 3500);
+
+function forcarEntradaNoSite() {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+
+    if (splash) {
+        // 1. Faz sumir visualmente
+        splash.style.opacity = '0';
+        splash.style.transition = 'opacity 0.8s ease';
+        
+        // 2. Tira da frente para você conseguir clicar no site
+        setTimeout(() => {
+            splash.style.display = 'none';
+            
+            // 3. Mostra o alerta de boas-vindas
+            if (alerta) {
+                alerta.style.top = '0px';
+                setTimeout(() => {
+                    alerta.style.top = '-100px';
+                }, 3000);
+            }
+        }, 800);
+    }
+}
+
+// Executa o comando de abrir o site após 2.5 segundos cravados
+setTimeout(forcarEntradaNoSite, 2500);
+
+// Espera 3 segundos e apaga a tela de carregamento na marra
+setTimeout(function() {
+    var splash = document.getElementById('splash-screen');
+    if (splash) {
+        splash.style.display = 'none';
+    }
+    // Mostra o alerta de boas vindas
+    var alerta = document.getElementById('welcome-alert');
+    if (alerta) {
+        alerta.classList.add('show-alert');
+    }
+}, 3000);
+
+// Função que limpa a tela e libera o site
+function limparTela() {
+    const splash = document.getElementById('splash-screen');
+    if (splash) {
+        splash.style.display = 'none'; // Mata o carregamento
+    }
+    document.body.style.overflow = 'auto'; // Garante que você consiga dar scroll
+}
+
+// Executa em 2 segundos
+setTimeout(limparTela, 2000);
+
+function iniciarSiteComAnimacao() {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+    const itensParaAnimar = document.querySelectorAll('.revelar-item');
+
+    // 1. Esconde o splash
+    if (splash) {
+        splash.style.opacity = '0';
+        setTimeout(() => {
+            splash.style.display = 'none';
+            
+            // 2. DISPARA AS ANIMAÇÕES (Sincronizado com a saída do splash)
+            itensParaAnimar.forEach((item) => {
+                item.classList.add('visivel');
+            });
+
+            // 3. Mostra o Bem-vindo
+            if (alerta) {
+                alerta.style.top = '0';
+                setTimeout(() => { alerta.style.top = '-100px'; }, 3000);
+            }
+        }, 800);
+    }
+}
+
+// Inicia tudo após 2.5 segundos (tempo para ver o logo e a barra)
+setTimeout(iniciarSiteComAnimacao, 2500);
+
+setTimeout(function() {
+    const splash = document.getElementById('splash-screen');
+    if (splash) {
+        splash.style.opacity = '0';
+        splash.style.transition = 'opacity 0.5s ease';
+        
+        // Remove totalmente do código após sumir
+        setTimeout(() => {
+            splash.remove(); 
+            document.body.style.overflow = 'auto';
+        }, 500);
+    }
+}, 2800); // Tempo um pouco menor que a animação dos itens para dar o "match"
+
+window.addEventListener('load', () => {
+    const splash = document.getElementById('splash-screen');
+    const corpoSite = document.body;
+
+    // Tempo total do Splash (3 segundos)
+    setTimeout(() => {
+        // 1. Some com o Splash
+        if (splash) {
+            splash.style.opacity = '0';
+            splash.style.transition = 'opacity 0.8s ease';
+        }
+
+        // 2. Espera o Splash sumir e LIGA as animações do site
+        setTimeout(() => {
+            if (splash) splash.style.display = 'none';
+            
+            // Adiciona a classe que dispara todas as animações de uma vez
+            corpoSite.classList.add('ativa');
+            
+        }, 800);
+    }, 2500); 
+});
+
+window.addEventListener('load', () => {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+
+    // 1. Tempo de exibição do carregamento (2.5 segundos)
+    setTimeout(() => {
+        if (splash) {
+            // Inicia o fade-out da tela azul
+            splash.classList.add('splash-sumindo');
+
+            // 2. Espera a tela azul sumir totalmente para liberar o site
+            setTimeout(() => {
+                splash.style.display = 'none'; // Remove o bloqueio físico
+                
+                // ADICIONA A CLASSE QUE DISPARA AS ANIMAÇÕES DA TELA PRINCIPAL
+                document.body.classList.add('site-liberado');
+
+                // 3. Mostra o Bem-vindo por último
+                if (alerta) {
+                    alerta.classList.add('show-alert');
+                    setTimeout(() => alerta.classList.remove('show-alert'), 3000);
+                }
+            }, 800); // Tempo da transição de opacidade
+        }
+    }, 2500);
+});
+
+
+window.onload = function() {
+    const splash = document.getElementById('splash-screen');
+    
+    // Espera 2.5 segundos (tempo da barra encher)
+    setTimeout(() => {
+        if (splash) {
+            // Passo 1: Inicia o sumiço da tela azul
+            splash.classList.add('splash-fade-out');
+            
+            // Passo 2: Assim que o azul começar a sumir, liberamos a animação do site
+            setTimeout(() => {
+                // Remove o splash do caminho para não travar cliques
+                splash.style.display = 'none';
+                
+                // Ativa a animação de entrada da tela principal
+                document.body.classList.add('animar-agora');
+                
+            }, 500); // Meio segundo após o início do fade-out
+        }
+    }, 2500);
+};
+
+window.onload = function() {
+    const splash = document.getElementById('splash-screen');
+    const alerta = document.getElementById('welcome-alert');
+
+    // 1. Tempo do carregamento (2.5s)
+    setTimeout(() => {
+        if (splash) {
+            splash.style.opacity = '0';
+            splash.style.transition = 'opacity 0.6s ease';
+
+            // 2. Quando o splash sumir, liga o site
+            setTimeout(() => {
+                splash.style.display = 'none';
+                
+                // Ativa a animação da tela principal
+                document.body.classList.add('site-ativo');
+
+                // 3. Mostra o Bem-vindo
+                alerta.classList.add('show-welcome');
+                setTimeout(() => {
+                    alerta.classList.remove('show-welcome');
+                }, 3500);
+
+            }, 600);
+        }
+    }, 2500);
+}
+
+window.addEventListener('load', () => {
+    const splash = document.getElementById('splash-screen');
+    
+    // 1. Espera 3 segundos da barra enchendo
+    setTimeout(() => {
+        if (splash) {
+            // Some o splash
+            splash.style.opacity = '0';
+            
+            setTimeout(() => {
+                splash.style.display = 'none';
+                
+                // 2. LIGA O SITE E DISPARA A ANIMAÇÃO NA HORA
+                document.body.classList.add('mostrar-site');
+                
+                // Inicia o AOS se você estiver usando
+                if (typeof AOS !== 'undefined') {
+                    AOS.init();
+                }
+            }, 600);
+        }
+    }, 3000);
+});

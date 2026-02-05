@@ -1,0 +1,1717 @@
+/* Cores NowCred */
+:root {
+    --azul-principal: #004aad;
+    --azul-escuro: #002d6b;
+    --ouro: #c5a040;
+    --branco: #ffffff;
+    --cinza-claro: #f4f7f6;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { overflow-x: hidden; }
+.container { max-width: 1200px; margin: auto; padding: 0 20px; }
+
+/* HERO */
+.hero { background: linear-gradient(135deg, var(--azul-principal) 0%, var(--azul-escuro) 100%); padding: 20px 0 100px 0; color: var(--branco); position: relative; }
+.navbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px; }
+.logo { font-size: 28px; font-weight: 800; display: flex; align-items: center; gap: 10px; }
+.logo i { color: var(--ouro); }
+.hero-flex { display: flex; justify-content: space-between; align-items: center; gap: 50px; flex-wrap: wrap; }
+.hero-text { flex: 1; min-width: 300px; }
+.hero-text h1 { font-size: 45px; line-height: 1.1; margin-bottom: 30px; }
+.hero-text span { color: var(--ouro); }
+.hero-btns { display: flex; gap: 15px; }
+.btn-white { background: var(--branco); color: var(--azul-principal); padding: 15px 25px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+.btn-gold-wpp { background: var(--ouro); color: var(--branco); padding: 15px 25px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+
+/* SIMULADOR */
+.sim-card { background: var(--branco); color: #333; padding: 30px; border-radius: 20px; width: 380px; box-shadow: 0 15px 30px rgba(0,0,0,0.3); }
+.sim-header { color: var(--azul-principal); font-weight: bold; text-align: center; margin-bottom: 20px; font-size: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+.range-labels { display: flex; justify-content: space-between; font-size: 12px; font-weight: bold; color: var(--azul-principal); margin-top: 10px; }
+input[type=range] { width: 100%; accent-color: var(--azul-principal); margin-bottom: 15px; }
+.res-area { text-align: center; background: #f9f9f9; padding: 15px; border-radius: 10px; border: 1px dashed #ccc; margin: 20px 0; }
+.btn-action { width: 100%; background: var(--ouro); color: white; border: none; padding: 15px; border-radius: 5px; font-weight: bold; cursor: pointer; }
+
+/* OBJETIVOS */
+.objectives { padding: 80px 0; text-align: center; }
+.title { font-size: 30px; color: #444; margin-bottom: 10px; }
+.subtitle { color: var(--ouro); font-weight: bold; margin-bottom: 50px; }
+.options-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 40px; }
+.opt-box { border: 1px solid #eee; padding: 30px; border-radius: 10px; transition: 0.3s; }
+.opt-box:hover { border-color: var(--ouro); transform: translateY(-5px); }
+.opt-box i { font-size: 40px; color: var(--azul-principal); margin-bottom: 15px; }
+.btn-simule-central { background: var(--ouro); color: white; border: none; padding: 18px 40px; border-radius: 5px; font-weight: bold; font-size: 18px; cursor: pointer; box-shadow: 0 5px 15px rgba(197, 160, 64, 0.4); }
+
+/* PASSOS */
+.steps { padding: 80px 0; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200'); background-size: cover; text-align: center; color: white; }
+.white-title { margin-bottom: 10px; }
+.gold-subtitle { color: var(--ouro); margin-bottom: 50px; font-weight: bold; }
+.steps-flex { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; }
+.step-item { flex: 1; min-width: 200px; }
+.step-icon { width: 80px; height: 80px; border: 2px solid var(--ouro); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 30px; color: var(--ouro); }
+
+/* FOOTER */
+.footer { background: #1a1a1a; color: white; padding: 80px 0 0 0; }
+.footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; padding-bottom: 60px; }
+.info-line { margin-bottom: 15px; display: flex; align-items: center; gap: 10px; color: #ccc; }
+.info-line i { color: var(--ouro); }
+.form-container { background: #222; padding: 30px; border-radius: 10px; }
+.form-container input, .form-container select { width: 100%; padding: 12px; margin-bottom: 15px; border: none; border-radius: 4px; }
+.btn-submit { width: 100%; background: var(--azul-principal); color: white; border: none; padding: 15px; border-radius: 4px; font-weight: bold; cursor: pointer; }
+.nowcred-logo-footer { margin-top: 40px; font-size: 30px; font-weight: bold; color: var(--branco); }
+
+/* WPP FLOAT */
+.wpp-float { position: fixed; bottom: 30px; right: 30px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 35px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); z-index: 999; }
+.wave { position: absolute; bottom: -5px; width: 100%; }
+
+/* SEÇÃO SOBRE */
+.about-nowcred {
+    padding: 100px 0;
+    background-color: var(--cinza-claro);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.section-title {
+    font-size: 36px;
+    color: var(--azul-escuro);
+    margin-bottom: 10px;
+}
+
+.section-title span {
+    color: var(--azul-principal);
+}
+
+.highlight-text {
+    color: var(--ouro);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.description {
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Cards de CNPJ */
+.cnpj-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.cnpj-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid var(--azul-principal);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.cnpj-box h4 {
+    color: var(--azul-escuro);
+    margin: 10px 0;
+}
+
+.cnpj-number {
+    font-family: 'Courier New', Courier, monospace;
+    background: #f0f4f8;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+.badge {
+    background: var(--azul-principal);
+    color: white;
+    font-size: 10px;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+/* Estatísticas */
+.stat-card {
+    background: var(--azul-principal);
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    background: var(--azul-escuro);
+}
+
+.stat-card i {
+    font-size: 3rem;
+    color: var(--ouro);
+    margin-bottom: 15px;
+}
+
+.stat-card h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .cnpj-cards { grid-template-columns: 1fr; }
+}
+
+/* Botão Saiba Mais */
+.btn-saiba-mais {
+    background: transparent;
+    color: var(--azul-principal);
+    border: 2px solid var(--azul-principal);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-saiba-mais:hover {
+    background: var(--azul-principal);
+    color: white;
+}
+
+/* Estilo do Modal (Fundo escuro) */
+.modal {
+    display: none; /* Escondido por padrão */
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    backdrop-filter: blur(5px);
+}
+
+/* Conteúdo do Modal */
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 40px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.modal-header {
+    text-align: center;
+    border-bottom: 2px solid var(--cinza-claro);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.modal-header i { font-size: 40px; color: var(--ouro); }
+.modal-header h2 { color: var(--azul-escuro); margin-top: 10px; }
+
+.modal-body h3 {
+    color: var(--azul-principal);
+    margin: 25px 0 10px 0;
+    border-left: 4px solid var(--ouro);
+    padding-left: 10px;
+}
+
+.modal-body p {
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.modal-footer-info {
+    background: var(--cinza-claro);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+.close {
+    position: absolute;
+    right: 25px;
+    top: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.close:hover { color: var(--azul-principal); }
+
+/* Configurações da Seção Escondida */
+.historia-expandida {
+    display: none; /* Começa escondido */
+    padding: 60px 0;
+    background-color: #f9f9f9;
+    border-top: 2px solid #eee;
+}
+
+/* A Linha Vertical Central */
+.timeline-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.timeline-container::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background-color: var(--azul-principal);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+}
+
+/* Itens da Linha do Tempo */
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+}
+
+/* Direita e Esquerda */
+.timeline-item:nth-child(odd) { left: 0; text-align: right; }
+.timeline-item:nth-child(even) { left: 50%; text-align: left; }
+
+/* Ícones nos Círculos */
+.timeline-icon {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    right: -20px;
+    background-color: var(--ouro);
+    border: 4px solid var(--azul-principal);
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+
+.timeline-item:nth-child(even) .timeline-icon { left: -20px; }
+
+/* Balões de Texto */
+.timeline-content {
+    padding: 20px 30px;
+    background-color: white;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.date {
+    font-weight: bold;
+    color: var(--ouro);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.timeline-content h3 {
+    color: var(--azul-escuro);
+    margin-bottom: 10px;
+}
+
+/* Responsivo para Celular */
+@media screen and (max-width: 600px) {
+    .timeline-container::after { left: 31px; }
+    .timeline-item { width: 100%; padding-left: 70px; padding-right: 25px; text-align: left !important; }
+    .timeline-icon { left: 11px !important; }
+}
+
+/* Botão com efeito de pulso */
+.btn-chamativo {
+    background: linear-gradient(45deg, #004aad, #00d4ff);
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0, 74, 173, 0.3);
+    animation: pulsar 2s infinite;
+}
+
+@keyframes pulsar {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Estilo da Timeline */
+.timeline { position: relative; max-width: 800px; margin: 0 auto; border-left: 4px solid #004aad; padding-left: 30px; }
+.timeline-item { position: relative; margin-bottom: 40px; }
+.timeline-dot { position: absolute; left: -39px; top: 5px; width: 14px; height: 14px; background: #c5a040; border: 4px solid #004aad; border-radius: 50%; }
+.timeline-date { font-weight: bold; color: #c5a040; margin-bottom: 5px; }
+.timeline-content { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.timeline-content h3 { color: #002d6b; margin-bottom: 10px; }
+
+
+
+.hero-nowcred {
+    background: linear-gradient(135deg, #004aad 0%, #002d6b 100%);
+    padding: 80px 0;
+    color: white;
+}
+
+.hero-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Lado da História */
+.hero-historia { flex: 1; }
+.titulo-orgulho { font-size: 45px; font-weight: 900; margin-bottom: 20px; }
+.titulo-orgulho span { color: #c5a040; }
+.subtitulo-vibrante { font-size: 18px; margin-bottom: 30px; opacity: 0.9; }
+
+.legado-badges { margin-bottom: 25px; }
+.badge-item { display: flex; align-items: center; margin-bottom: 10px; font-size: 16px; }
+.badge-item i { color: #c5a040; margin-right: 15px; font-size: 20px; }
+
+.btn-legado {
+    background: transparent;
+    color: #c5a040;
+    border: 2px solid #c5a040;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-legado:hover { background: #c5a040; color: white; }
+
+.historia-detalhes {
+    display: none;
+    margin-top: 20px;
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Lado do Simulador */
+.hero-simulador { flex: 0.8; }
+.card-simulacao { background: white; color: #333; padding: 35px; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+.input-block { margin-bottom: 20px; }
+.labels { display: flex; justify-content: space-between; font-size: 12px; margin-top: 5px; }
+.res-destaque { background: #f8f9fa; padding: 20px; border-radius: 10px; text-align: center; margin: 20px 0; border: 1px dashed #004aad; }
+.res-destaque h2 { color: #004aad; font-size: 32px; }
+.btn-solicitar { width: 100%; background: #c5a040; border: none; padding: 18px; color: white; font-weight: bold; border-radius: 10px; cursor: pointer; font-size: 18px; }
+
+@media (max-width: 900px) {
+    .hero-flex { flex-direction: column; text-align: center; }
+    .badge-item { justify-content: center; }
+}
+
+#particles-background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1; /* Garante que a animação fique atrás do conteúdo */
+}
+
+.topo-site {
+    position: relative; /* Importante para que a animação se posicione corretamente dentro dela */
+    background: linear-gradient(135deg, #004aad 0%, #002d6b 100%);
+    padding: 100px 0;
+    color: white;
+    overflow: hidden; /* Esconde qualquer partícula que saia dos limites */
+}
+
+/* CONFIGURAÇÕES GERAIS */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; color: #fff; line-height: 1.6; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* ANIMAÇÃO DE FUNDO (SITE TODO) */
+.universo-nowcred {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1; background: radial-gradient(circle at center, #004aad 0%, #001a3d 100%);
+}
+.universo-nowcred::after {
+    content: ""; position: absolute; width: 200%; height: 200%; top: -50%; left: -50%;
+    background-image: radial-gradient(2px 2px at 40px 60px, #c5a040, transparent), radial-gradient(2px 2px at 100px 150px, #fff, transparent);
+    background-size: 300px 300px; animation: girar 80s linear infinite; opacity: 0.3;
+}
+@keyframes girar { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+/* HEADER */
+header { padding: 20px 0; background: rgba(0,0,0,0.2); backdrop-filter: blur(5px); }
+.nav-flex { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 24px; font-weight: 900; letter-spacing: -1px; }
+.logo span { color: #c5a040; }
+nav a { color: #fff; text-decoration: none; margin-left: 20px; font-size: 14px; font-weight: 700; }
+
+/* HERO */
+.hero-section { padding: 80px 0; }
+.hero-flex { display: flex; align-items: center; flex-wrap: wrap; gap: 40px; }
+.col-text { flex: 1; min-width: 300px; }
+.titulo-principal { font-size: 48px; font-weight: 900; margin-bottom: 20px; }
+.titulo-principal span { color: #c5a040; }
+.passo { display: flex; align-items: center; margin-bottom: 15px; font-size: 16px; }
+.passo i { color: #c5a040; margin-right: 12px; }
+
+/* CARD SIMULADOR */
+.col-simulador { flex: 0.8; min-width: 320px; }
+.card-simulador { background: #fff; color: #333; padding: 40px; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+.card-simulador h3 { margin-bottom: 25px; color: #004aad; font-weight: 900; }
+.field { margin-bottom: 20px; }
+.field label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 10px; }
+.range-info { text-align: center; font-weight: 900; color: #004aad; margin-top: 5px; }
+.resultado { background: #f4f7f6; padding: 20px; border-radius: 12px; text-align: center; margin: 25px 0; border: 1px solid #ddd; }
+.resultado h2 { font-size: 32px; color: #004aad; margin: 5px 0; }
+.btn-principal { width: 100%; padding: 18px; border: none; border-radius: 10px; background: #c5a040; color: #fff; font-size: 18px; font-weight: 900; cursor: pointer; transition: 0.3s; }
+.btn-principal:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(197, 160, 64, 0.4); }
+
+/* MAPA */
+.mapa-area { padding: 60px 0; background: rgba(255,255,255,0.05); }
+.texto-mapa { text-align: center; margin-bottom: 30px; }
+.mapa-box { border-radius: 20px; overflow: hidden; border: 3px solid #c5a040; }
+
+/* WHATSAPP FLOAT */
+.float-zap { position: fixed; bottom: 30px; right: 30px; background: #25d366; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 30px; color: #fff; box-shadow: 0 10px 20px rgba(0,0,0,0.3); z-index: 1000; text-decoration: none; }
+
+footer { padding: 40px 0; background: #001a3d; font-size: 12px; opacity: 0.7; }
+.foot-grid { display: flex; justify-content: space-between; }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    /* Azul marinho profundo para dar contraste total com texto branco */
+    background-color: #001a3d; 
+    color: #ffffff; /* Garante que todo texto padrão seja branco */
+    min-height: 100vh;
+}
+
+/* Se você tiver parágrafos que sumiram, force a cor branca neles */
+p, span, h1, h2, h3, h4 {
+    color: #ffffff;
+}
+
+/* Destaque dourado para o que for importante */
+strong, .destaque {
+    color: #c5a040;
+}
+
+/* Cria um fundo para as áreas de texto não ficarem soltas no azul */
+.col-historia, .secao-texto {
+    background: rgba(0, 0, 0, 0.3); /* Uma sombra suave atrás do texto */
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px); /* Efeito de vidro para destacar do fundo */
+}
+
+/* Força o texto a ser branco puro */
+h1, h2, p, li {
+    color: #ffffff !important;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5); /* Sombra leve nas letras */
+}
+
+/* Ajuste dos Cards de CNPJ */
+.cnpj-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.cnpj-box {
+    background: rgba(255, 255, 255, 0.95); /* Fundo branco quase sólido */
+    color: #002d6b; /* Texto azul escuro para contraste */
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 280px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+    border: 2px solid #c5a040; /* Borda dourada para destaque */
+}
+
+.cnpj-box h4 {
+    color: #004aad;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.cnpj-number {
+    background: #eef4ff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: #c5a040;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Ajuste dos Cards de Estatísticas */
+.about-stats {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.stat-card {
+    background: rgba(0, 74, 173, 0.8); /* Fundo azul médio transparente */
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    flex: 1;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px); /* Efeito de vidro embaçado */
+}
+
+.stat-card i {
+    font-size: 40px;
+    color: #c5a040; /* Ícones em dourado */
+    margin-bottom: 15px;
+}
+
+.stat-card h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* --- CARDS DE CNPJ (Agora com contraste máximo) --- */
+.cnpj-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.cnpj-box {
+    background: #ffffff !important; /* Branco 100% sólido (sem transparência) */
+    color: #1a1a1a !important; /* Quase preto para leitura perfeita */
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 280px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5); /* Sombra forte para separar do fundo */
+    position: relative;
+    border: 3px solid #c5a040; /* Borda dourada mais grossa */
+}
+
+.cnpj-box h4 {
+    color: #004aad !important; /* Azul forte nos títulos */
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.cnpj-box p {
+    color: #333 !important; /* Garante que o texto corrido seja escuro */
+}
+
+.cnpj-number {
+    background: #f0f4f8;
+    color: #004aad;
+    padding: 8px 12px;
+    border-radius: 6px;
+    display: inline-block;
+    font-weight: 900;
+    margin: 10px 0;
+    border: 1px solid #d1d9e6;
+}
+
+/* --- CARDS DE ESTATÍSTICAS (Escuro com brilho) --- */
+.about-stats {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: #001a3d !important; /* Azul Marinho Profundo (Sólido) */
+    color: #ffffff !important; /* Texto Branco Puro */
+    padding: 35px;
+    border-radius: 20px;
+    flex: 1;
+    text-align: center;
+    border: 2px solid #c5a040; /* Moldura dourada */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.stat-card i {
+    font-size: 45px;
+    color: #c5a040 !important; /* Ícone dourado vibrante */
+    margin-bottom: 20px;
+    display: block;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #ffffff !important;
+    font-weight: 900;
+}
+
+.stat-card p {
+    font-size: 16px;
+    color: #e0e0e0 !important; /* Branco levemente cinza para não cansar a vista */
+    opacity: 1 !important; /* Força a opacidade máxima */
+}
+
+/* Selo de Matriz/Expansão */
+.badge {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background: #c5a040;
+    color: #ffffff !important;
+    padding: 6px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 900;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 5;
+}
+
+/* FORÇANDO CONTRASTE NO SIMULADOR */
+.card-simulacao, .card-simulador {
+    background-color: #ffffff !important; /* Fundo branco puro */
+    color: #1a1a1a !important;            /* Texto quase preto */
+    opacity: 1 !important;                 /* Sem transparência */
+    padding: 30px !important;
+    border-radius: 20px !important;
+}
+
+/* Título do Simulador */
+.card-simulacao h3, .card-simulador h3 {
+    color: #004aad !important;
+    font-weight: 900 !important;
+    font-size: 26px !important;
+}
+
+/* Área do Valor (Onde aparece o R$) */
+.res-destaque, .resultado, .res-caixa {
+    background-color: #eef4f8 !important; /* Fundo cinza claro */
+    border: 2px solid #004aad !important;
+    color: #1a1a1a !important;
+    margin: 20px 0 !important;
+}
+
+/* O Valor da Parcela R$ */
+#resValor, #resV, #resParcela {
+    color: #004aad !important;
+    font-size: 38px !important;
+    font-weight: 900 !important;
+    display: block !important;
+}
+
+/* Textos pequenos dentro do simulador */
+.res-destaque p, .res-destaque span, .res-destaque small {
+    color: #333333 !important;
+    font-weight: 700 !important;
+}
+
+/* Labels e Labels de Range */
+label, .range-labels, .range-info {
+    color: #1a1a1a !important; /* Garante que o texto de "Quanto você precisa" apareça */
+    font-weight: 700 !important;
+}
+
+/* Configuração Base para os itens que vão animar */
+.revelar-esquerda, .revelar-direita, .revelar-subir {
+    opacity: 0;
+    transition: all 0.8s ease-out;
+    filter: blur(5px); /* Efeito de foco ao aparecer */
+}
+
+/* Vindo da Esquerda */
+.revelar-esquerda {
+    transform: translateX(-100px);
+}
+
+/* Vindo da Direita */
+.revelar-direita {
+    transform: translateX(100px);
+}
+
+/* Subindo suavemente */
+.revelar-subir {
+    transform: translateY(50px);
+}
+
+/* Classe que o JavaScript vai adicionar quando o usuário chegar no item */
+.ativo {
+    opacity: 1 !important;
+    transform: translate(0, 0) !important;
+    filter: blur(0);
+}
+
+/* Delay para os cards não aparecerem todos juntos (fica mais profissional) */
+.delay-1 { transition-delay: 0.2s; }
+.delay-2 { transition-delay: 0.4s; }
+.delay-3 { transition-delay: 0.6s; }
+
+/* 1. Definição das Animações */
+@keyframes deslizarDireita {
+    from { opacity: 0; transform: translateX(100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes deslizarEsquerda {
+    from { opacity: 0; transform: translateX(-100px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes surgir {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 2. Aplicação Forçada nos Seus Elementos */
+
+/* Forçando o Simulador a vir da Direita */
+.card-simulacao, .card-simulador, .hero-simulador {
+    animation: deslizarDireita 1.2s ease-out forwards !important;
+}
+
+/* Forçando a História/Texto a vir da Esquerda */
+.col-historia, .about-content, .texto-topo {
+    animation: deslizarEsquerda 1.2s ease-out forwards !important;
+}
+
+/* Forçando os Cards de CNPJ e Stats a subirem */
+.cnpj-box, .stat-card, .mapa-box {
+    opacity: 0; /* Começa invisível */
+    animation: surgir 1s ease-out forwards !important;
+}
+
+/* Delays para não aparecer tudo de uma vez (efeito cascata) */
+.cnpj-box:nth-child(1) { animation-delay: 0.3s !important; }
+.cnpj-box:nth-child(2) { animation-delay: 0.6s !important; }
+.stat-card:nth-child(1) { animation-delay: 0.8s !important; }
+.stat-card:nth-child(2) { animation-delay: 1s !important; }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #001a3d !important; /* Azul marinho base */
+    color: white !important;
+}
+
+.universo-nowcred {
+    background: linear-gradient(135deg, #004aad 0%, #001a3d 100%) !important;
+}
+
+/* Definição dos movimentos */
+@keyframes virDaEsquerda {
+    0% { opacity: 0; transform: translateX(-150px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes virDaDireita {
+    0% { opacity: 0; transform: translateX(150px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes subirSuave {
+    0% { opacity: 0; transform: translateY(50px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* APLICANDO NOS SEUS BLOCOS ESPECÍFICOS */
+
+/* 1. Tudo que for texto de apresentação (História) */
+section .container > div:first-child, .col-historia, .about-content {
+    animation: virDaEsquerda 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards !important;
+}
+
+/* 2. Tudo que for Simulador ou Formuário */
+.hero-simulador, .card-simulacao, .card-simulador, .col-simulador {
+    animation: virDaDireita 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards !important;
+}
+
+/* 3. Cards de CNPJ, Estatísticas e o Mapa */
+.cnpj-box, .stat-card, .mapa-box, .cnpj-cards > div {
+    opacity: 0;
+    animation: subirSuave 1s ease-out forwards !important;
+}
+
+/* Escalonamento (um card aparece depois do outro) */
+.cnpj-box:nth-child(2), .stat-card:nth-child(2) { animation-delay: 0.4s !important; }
+.cnpj-box:nth-child(3), .stat-card:nth-child(3) { animation-delay: 0.7s !important; }
+
+.revelar {
+    animation: virDaDireita 1.5s ease forwards !important;
+}
+
+#splash-screen {
+    position: fixed;
+    inset: 0;
+    background: #001a3d; /* Azul Profundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    transition: all 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+#logo-nowcred {
+    width: 280px; /* Tamanho do logo */
+    filter: drop-shadow(0 0 15px rgba(197, 160, 64, 0.5));
+    margin-bottom: 30px;
+    display: block;
+}
+
+/* Barra de progresso animada */
+.loader-container {
+    width: 250px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.loader-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #c5a040, #ffd700);
+    box-shadow: 0 0 10px #c5a040;
+    animation: progresso 2.5s ease-in-out forwards;
+}
+
+.loading-text {
+    color: #c5a040;
+    font-family: sans-serif;
+    font-size: 12px;
+    margin-top: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Animação de Saída (Afastando e sumindo) */
+.splash-out {
+    opacity: 0 !important;
+    transform: scale(2); /* Faz o logo "vir" na direção da tela e sumir */
+    pointer-events: none;
+}
+
+/* Alerta de Boas-vindas */
+#welcome-alert {
+    position: fixed;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c5a040;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 0 0 20px 20px;
+    font-weight: bold;
+    z-index: 9999;
+    transition: top 0.5s ease;
+}
+
+.show-alert { top: 0 !important; }
+
+@keyframes progresso {
+    0% { width: 0%; }
+    100% { width: 100%; }
+}
+
+#splash-screen {
+    position: fixed;
+    inset: 0;
+    background: #0d1b2a; /* Cor exata do fundo da foto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    transition: all 0.6s cubic-bezier(0.7, 0, 0.3, 1);
+}
+
+#logo-nowcred {
+    width: 320px; /* Tamanho proporcional à foto */
+    filter: drop-shadow(0 0 20px rgba(197, 160, 64, 0.4));
+    margin-bottom: 40px;
+}
+
+.loader-container {
+    width: 280px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.loader-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #c5a040, #ffd700);
+    box-shadow: 0 0 10px #c5a040;
+    /* Reduzi para 1.5 segundos para não demorar */
+    animation: progresso 1.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes progresso {
+    to { width: 100%; }
+}
+
+/* Efeito de saída: afastar e sumir */
+.splash-out {
+    opacity: 0 !important;
+    transform: scale(1.2); /* Afasta levemente */
+    pointer-events: none;
+}
+
+#welcome-alert {
+    position: fixed;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c5a040;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 0 0 20px 20px;
+    font-weight: bold;
+    z-index: 9999;
+    transition: top 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.show-alert { top: 0 !important; }
+
+#splash-screen {
+    position: fixed;
+    inset: 0;
+    background: #0d1b2a !important; /* Azul escuro idêntico à foto */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Estilização do Nome NowCred para não depender só da imagem */
+.logo-wrapper { text-align: center; margin-bottom: 30px; }
+.logo-text { color: white; font-family: sans-serif; font-size: 42px; letter-spacing: 2px; }
+.logo-text span { color: #c5a040; } /* Dourado */
+
+#logo-nowcred {
+    width: 120px; 
+    filter: drop-shadow(0 0 15px rgba(197, 160, 64, 0.6));
+    margin-bottom: 10px;
+}
+
+.loader-container {
+    width: 280px;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.loader-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #c5a040, #ffd700);
+    box-shadow: 0 0 15px #c5a040;
+    /* Animação ultra rápida: 1.2 segundos */
+    animation: progressoRapido 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes progressoRapido {
+    to { width: 100%; }
+}
+
+/* Efeito de saída: Afastar para o fundo */
+.splash-out {
+    opacity: 0 !important;
+    transform: scale(0.8) !important; /* "Encolhe" para o fundo */
+    pointer-events: none;
+}
+
+#welcome-alert {
+    position: fixed;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c5a040;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 0 0 20px 20px;
+    font-weight: bold;
+    z-index: 9999;
+    transition: top 0.4s ease;
+}
+
+.show-alert { top: 0 !important; }
+
+#splash-screen {
+    position: fixed;
+    inset: 0;
+    background: #0d1b2a !important; /* Azul escuro da foto */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Estilo do Logo Principal (Substitui a imagem quebrada) */
+.logo-nowcred-main {
+    color: #ffffff;
+    font-family: 'Arial Black', sans-serif;
+    font-size: 55px;
+    letter-spacing: -2px;
+    margin: 0;
+    line-height: 1;
+}
+
+.logo-nowcred-main span {
+    color: #c5a040; /* Dourado da foto */
+}
+
+.logo-subtitle {
+    color: #c5a040;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* Barra de Carregamento */
+.loader-container {
+    width: 280px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    margin-top: 40px;
+    overflow: hidden;
+}
+
+.loader-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #c5a040, #ffd700);
+    box-shadow: 0 0 15px #c5a040;
+    animation: carregarBarra 1.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes carregarBarra {
+    to { width: 100%; }
+}
+
+.loading-text {
+    color: rgba(255,255,255,0.5);
+    font-size: 10px;
+    margin-top: 15px;
+    letter-spacing: 2px;
+}
+
+/* Efeito de Saída REVELANDO A TELA PRINCIPAL */
+.splash-sumir {
+    opacity: 0 !important;
+    transform: scale(1.1);
+    pointer-events: none;
+}
+
+#welcome-alert {
+    position: fixed;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c5a040;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 0 0 20px 20px;
+    z-index: 9999;
+    transition: top 0.5s ease;
+}
+
+.show-alert { top: 0 !important; }
+
+/* Força o Splash a sumir quando a função for chamada */
+#splash-screen {
+    pointer-events: none; /* Isso permite clicar no que está atrás mesmo se ele bugar */
+}
+
+/* Garante que o corpo do site não fique escondido */
+body {
+    overflow: auto !important;
+    height: auto !important;
+}
+
+/* Estilo do Logo sem imagem quebrado */
+.logo-nowcred-main {
+    font-family: 'Arial Black', sans-serif !important;
+    font-size: clamp(30px, 10vw, 60px) !important;
+    color: white !important;
+    text-align: center;
+}
+.logo-nowcred-main span {
+    color: #c5a040 !important;
+}
+
+/* Isso força o splash a sumir sozinho mesmo se o JS der erro */
+#splash-screen {
+    animation: sumirTela 0.5s forwards;
+    animation-delay: 3s; /* Tempo que ele fica na tela antes de sumir */
+    pointer-events: none; /* Permite clicar no site por baixo */
+}
+
+@keyframes sumirTela {
+    from { opacity: 1; visibility: visible; }
+    to { opacity: 0; visibility: hidden; display: none; }
+}
+
+/* Garante que o conteúdo do site apareça */
+body {
+    overflow: auto !important;
+}
+
+/* Ajuste do Logo Principal (Texto para não quebrar) */
+.logo-nowcred-main {
+    font-family: 'Arial Black', sans-serif !important;
+    font-size: 50px !important;
+    color: #fff !important;
+    text-align: center;
+}
+.logo-nowcred-main span {
+    color: #c5a040 !important;
+}
+
+/* Configuração do Balão de Bem-vindo */
+#welcome-alert {
+    position: fixed;
+    top: -100px; /* Começa escondido acima da tela */
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c5a040; /* Dourado NowCred */
+    color: white;
+    padding: 15px 40px;
+    border-radius: 0 0 20px 20px;
+    font-weight: bold;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    
+    /* ANIMAÇÃO AUTOMÁTICA */
+    animation: descerBemVindo 4s ease-in-out forwards;
+    animation-delay: 3.5s; /* Espera o splash sumir (3s) + meio segundo */
+}
+
+@keyframes descerBemVindo {
+    0% { top: -100px; }      /* Escondido */
+    20% { top: 0; }          /* Desce e aparece */
+    80% { top: 0; }          /* Fica parado visível */
+    100% { top: -100px; }    /* Sobe e some de novo */
+}
+
+/* Isso cria um fundo escuro e sólido para o texto branco saltar aos olhos */
+.card-historia, .timeline-item, .container-texto {
+    background-color: #001a3d !important; /* Azul marinho bem escuro */
+    padding: 30px !important;
+    border-radius: 15px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+    color: #ffffff !important; /* Força o texto a ser branco puro */
+}
+
+/* Se o título estiver sumindo no branco, mude para azul escuro */
+h1, h2, h3 {
+    color: #0046ad !important;
+}
+
+#welcome-alert {
+    position: fixed !important;
+    top: 20px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background-color: #c5a040 !important; /* Dourado NowCred */
+    color: #000000 !important; /* Texto PRETO para contraste máximo no dourado */
+    padding: 15px 40px !important;
+    border-radius: 50px !important;
+    font-weight: bold !important;
+    z-index: 10001 !important; /* Fica acima de TUDO */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6) !important;
+}
+
+/* AJUSTE DA SEÇÃO DE HISTÓRIA (PARA CONSEGUIR LER) */
+.card-historia, 
+div[class*="content"], 
+.timeline-item {
+    background-color: #001a3d !important; /* Azul marinho fechado */
+    color: #ffffff !important;           /* Texto branco puro */
+    padding: 25px !important;
+    border-radius: 15px !important;
+    border: 1px solid #c5a040 !important; /* Borda dourada para separar do fundo */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+}
+
+/* FORÇANDO O TEXTO DENTRO DA HISTÓRIA A FICAR VISÍVEL */
+.card-historia p, 
+.card-historia span, 
+.card-historia h3 {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* RESOLVENDO O BEM-VINDO (PARA APARECER NO TOPO) */
+#welcome-alert {
+    display: block !important;
+    position: fixed !important;
+    top: 20px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background: #c5a040 !important;
+    color: #000 !important; /* Texto preto para ler no dourado */
+    padding: 15px 30px !important;
+    z-index: 99999 !important;
+    border-radius: 10px !important;
+    font-weight: bold !important;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4) !important;
+}
+
+
+/* 1. FAZENDO O BEM-VINDO SUMIR (ANIMAÇÃO FORÇADA) */
+#welcome-alert {
+    position: fixed !important;
+    top: 0 !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background: #c5a040 !important;
+    color: #000 !important;
+    padding: 15px 30px !important;
+    z-index: 10000 !important;
+    border-radius: 0 0 15px 15px !important;
+    /* Ele aparece e depois de 4 segundos ele sobe e some */
+    animation: sumirAlerta 0.5s forwards !important;
+    animation-delay: 4s !important; 
+}
+
+@keyframes sumirAlerta {
+    to { top: -150px !important; opacity: 0; }
+}
+
+/* 2. FORÇANDO A LEITURA DO TEXTO (HISTÓRIA) */
+/* Se o fundo for branco, o texto DEVE ser azul escuro */
+.card-historia, .secao-historia, .timeline-content {
+    background: #ffffff !important;
+    padding: 40px !important;
+    border-radius: 20px !important;
+}
+
+/* Força os títulos e textos a ficarem pretos/azuis para você conseguir ler */
+.card-historia h2, .card-historia h3, .card-historia p {
+    color: #001a3d !important; /* Azul quase preto */
+    opacity: 1 !important;
+    text-shadow: none !important;
+}
+
+/* 3. LIMPANDO O LOGO QUEBRADO */
+#logo-nowcred {
+    display: none !important; /* Esconde a imagem que está dando erro */
+}
+
+/* Estado inicial: invisível e deslocado */
+.revelar-item {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+/* Estado final: quando o site "acordar" */
+.revelar-item.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Delays para as coisas aparecerem uma depois da outra */
+.delay-1 { transition-delay: 0.2s; }
+.delay-2 { transition-delay: 0.4s; }
+.delay-3 { transition-delay: 0.6s; }
+
+/* 1. Definindo como os itens vão entrar */
+@keyframes entradaSuave {
+    0% { 
+        opacity: 0; 
+        transform: translateY(50px) scale(0.9); 
+        filter: blur(10px);
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0) scale(1); 
+        filter: blur(0);
+    }
+}
+
+/* 2. Aplicando a animação (Sincronizada com o fim do Splash) */
+/* Coloque essas classes nos seus elementos no HTML */
+.animar-entrada {
+    opacity: 0; /* Começa invisível */
+    animation: entradaSuave 1s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
+    animation-delay: 3s !important; /* Espera exatos 3 segundos (tempo do splash) */
+}
+
+/* Efeito Cascata (um depois do outro) */
+.delay-historia { animation-delay: 3.2s !important; }
+.delay-simulador { animation-delay: 3.5s !important; }
+.delay-cards { animation-delay: 3.8s !important; }
+
+/* 1. Esconde tudo inicialmente */
+.animar-site {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+/* 2. Só anima quando o Splash sumir e a classe 'ativa' aparecer */
+.ativa .animar-site {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Efeito Cascata: um após o outro */
+.ativa .delay-1 { transition-delay: 0.3s; }
+.ativa .delay-2 { transition-delay: 0.6s; }
+.ativa .delay-3 { transition-delay: 0.9s; }
+
+/* Estado do site antes de carregar */
+.escondido-inicial {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+    pointer-events: none; /* Impede cliques acidentais enquanto carrega */
+}
+
+/* Estado do site DEPOIS que o splash sai */
+.site-liberado .escondido-inicial {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Efeito Cascata: as coisas aparecem em tempos diferentes */
+.site-liberado .escondido-inicial:nth-child(1) { transition-delay: 0.2s; }
+.site-liberado .escondido-inicial:nth-child(2) { transition-delay: 0.4s; }
+.site-liberado .escondido-inicial:nth-child(3) { transition-delay: 0.6s; }
+
+/* Splash sumindo suavemente */
+.splash-sumindo {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transition: opacity 1s ease !important;
+}
+
+/* 1. O site começa totalmente invisível e "abaixado" */
+.esperar-carregamento {
+    opacity: 0 !important;
+    transform: translateY(50px) !important;
+    transition: opacity 1s ease, transform 1s cubic-bezier(0.17, 0.67, 0.83, 0.67) !important;
+}
+
+/* 2. Classe que o JavaScript vai ativar para dar o 'Play' nas animações */
+.animar-agora .esperar-carregamento {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* 3. Garantir que o Splash suma rápido e saia do caminho */
+.splash-fade-out {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: opacity 0.6s ease-out !important;
+}
+
+/* 1. Esconde o site todo no início */
+#main-content {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease-out;
+    visibility: hidden;
+}
+
+/* 2. Classe que o JS vai injetar para dar o "PLAY" */
+.site-ativo #main-content {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+}
+
+/* 3. Ajuste de Contraste para os textos (História) */
+.card-historia p, .card-historia span {
+    color: #001a3d !important; /* Azul escuro para leitura no branco */
+    font-weight: 500;
+}
+
+/* 4. Faz o Bem-vindo descer e subir sozinho */
+#welcome-alert {
+    position: fixed;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c5a040;
+    color: #000;
+    padding: 15px 30px;
+    border-radius: 0 0 15px 15px;
+    z-index: 10001;
+    transition: top 0.5s ease;
+}
+.show-welcome { top: 0 !important; }
+
+/* Estilo do Rodapé de Confiança */
+.footer-seguranca {
+    background-color: #001a3d; /* O azul que você já tem */
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 3px solid #c5a040; /* Linha dourada para luxo */
+}
+
+.footer-content h3 {
+    color: #c5a040;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    font-size: 16px;
+    max-width: 800px;
+    margin: 0 auto 10px;
+    opacity: 0.9;
+}
+
+/* Garante que o texto da história seja lido (Branco no fundo escuro ou azul no claro) */
+.card-historia {
+    background: white !important;
+    color: #001a3d !important; /* Texto escuro no fundo branco */
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* RODAPÉ DE CONFIANÇA */
+.footer-autoridade {
+    background: #001a3d;
+    color: white;
+    padding: 80px 10% 40px;
+    border-top: 5px solid #c5a040;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-box i {
+    font-size: 40px;
+    color: #c5a040;
+    margin-bottom: 20px;
+}
+
+.footer-box h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.footer-box p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.8);
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    border-top: 1px solid rgba(197, 160, 64, 0.2);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* FORÇANDO A ANIMAÇÃO DO SITE */
+#conteudo-principal {
+    display: none; /* O SITE NÃO EXISTE ATÉ O CARREGAMENTO ACABAR */
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease-out;
+}
+
+.mostrar-site #conteudo-principal {
+    display: block !important;
+    animation: subidaForte 1.2s forwards;
+}
+
+@keyframes subidaForte {
+    from { opacity: 0; transform: translateY(100px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* RODAPÉ DE CONFIANÇA */
+.footer-autoridade {
+    background: #001a3d;
+    color: white;
+    padding: 80px 10% 40px;
+    border-top: 5px solid #c5a040;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-box i {
+    font-size: 40px;
+    color: #c5a040;
+    margin-bottom: 20px;
+}
+
+.footer-box h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.footer-box p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.8);
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    border-top: 1px solid rgba(197, 160, 64, 0.2);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* FORÇANDO A ANIMAÇÃO DO SITE */
+#conteudo-principal {
+    display: none; /* O SITE NÃO EXISTE ATÉ O CARREGAMENTO ACABAR */
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease-out;
+}
+
+.mostrar-site #conteudo-principal {
+    display: block !important;
+    animation: subidaForte 1.2s forwards;
+}
+
+@keyframes subidaForte {
+    from { opacity: 0; transform: translateY(100px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.social-icon {
+    display: inline-block !important;
+    cursor: pointer !important;
+    z-index: 999 !important; /* Garante que fique por cima de tudo */
+    text-decoration: none !important;
+}
+
+.social-icon i {
+    font-size: 24px; /* Ajuste o tamanho conforme desejar */
+    color: #c5a040; /* Cor dourada da Now Cred */
+    transition: transform 0.3s ease;
+}
+
+.social-icon:hover i {
+    transform: scale(1.2); /* Efeito de aumento ao passar o mouse */
+    color: #ffffff;
+}
+
+/* Estilo da Barra do Topo */
+.header-topo {
+    background-color: #001a3d; /* Azul Now Cred */
+    padding: 10px 5%;
+    border-bottom: 2px solid #c5a040; /* Linha Dourada */
+    display: flex;
+    justify-content: flex-end; /* Joga o botão para a direita */
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10002; /* Fica acima do splash e de tudo */
+}
+
+/* O Botão do Instagram */
+.botao-insta-topo {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: white !important;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.botao-insta-topo:hover {
+    transform: scale(1.05);
+}
+
+.botao-insta-topo i {
+    font-size: 18px;
+}

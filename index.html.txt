@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NowCred | Soluções Financeiras</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="modalHistoria" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="fecharModal()">&times;</span>
+        <div class="modal-header">
+            <i class="fas fa-landmark"></i>
+            <h2>Nossa Trajetória: NowCred</h2>
+        </div>
+        <div class="modal-body">
+            <p>A história da <strong>NowCred</strong> é marcada pelo compromisso com a democratização do crédito no Brasil. Tudo começou em <strong>18 de dezembro de 2017</strong>, no coração de São Paulo.</p>
+            
+            <h3>O Início em São Paulo (2017)</h3>
+            <p>Fundada como <strong>Now Cred Promotora de Vendas</strong>, a empresa estabeleceu sua sede em Santana, um dos polos comerciais mais tradicionais da capital paulista. O foco inicial foi suprir a necessidade de consultoria especializada em cobranças e informações cadastrais, ajudando bancos e clientes a encontrarem o equilíbrio financeiro através de dados precisos e atendimento humanizado.</p>
+
+            <h3>Evolução e Tecnologia</h3>
+            <p>Com o passar dos anos, a NowCred percebeu que o mercado precisava de mais do que apenas cobrança; precisava de <strong>soluções</strong>. Foi quando a empresa expandiu sua atuação para a assessoria de crédito direto, focando em produtos como o Consignado e a Antecipação do FGTS, sempre priorizando a segurança digital e o sigilo das informações de seus clientes.</p>
+
+            <h3>A Expansão para o Nordeste (2022)</h3>
+            <p>O sucesso do modelo de negócio em São Paulo permitiu um passo ambicioso: em <strong>04 de fevereiro de 2022</strong>, nasceu a <strong>Nowcred Soluções Ltda</strong> em Campina Grande, Paraíba. Esta nova entidade não foi apenas uma filial, mas uma evolução tecnológica da marca, levando a expertise paulista para o Nordeste e consolidando a NowCred como uma força nacional no setor de serviços financeiros.</p>
+
+            <div class="modal-footer-info">
+                <p>Hoje, com mais de 8 anos de mercado, a NowCred une a experiência de sua fundação em 2017 com a inovação de suas novas unidades, garantindo que cada cliente receba uma proposta justa, clara e objetiva.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="historia-expandida" id="secaoHistoria">
+    <div class="container">
+        <div class="timeline-container">
+            
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fas fa-flag"></i></div>
+                <div class="timeline-content">
+                    <span class="date">18 de Dezembro de 2017</span>
+                    <h3>O Nascimento em São Paulo</h3>
+                    <p>A <strong>Now Cred Promotora de Vendas</strong> (CNPJ 29.288.999/0001-06) inicia suas atividades no bairro de Santana, SP. O foco inicial era o suporte estratégico em cobranças e informações cadastrais, criando a base sólida de dados que temos hoje.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fas fa-sync-alt"></i></div>
+                <div class="timeline-content">
+                    <span class="date">2018 - 2021</span>
+                    <h3>A Evolução Digital</h3>
+                    <p>Percebendo as dores do mercado, a NowCred evolui de uma empresa de suporte para uma consultoria financeira direta. Começamos a democratizar o acesso ao crédito consignado e soluções para pessoas físicas.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fas fa-rocket"></i></div>
+                <div class="timeline-content">
+                    <span class="date">04 de Fevereiro de 2022</span>
+                    <h3>Expansão Nacional</h3>
+                    <p>Nasce a <strong>Nowcred Soluções Ltda</strong> (CNPJ 45.162.585/0001-84) em Campina Grande, PB. Essa expansão marca nossa chegada oficial ao Nordeste, unindo tecnologia de ponta com o atendimento humanizado que é nossa marca registrada.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fas fa-star"></i></div>
+                <div class="timeline-content">
+                    <span class="date">Hoje</span>
+                    <h3>Referência em Crédito</h3>
+                    <p>Com sedes em SP e PB, a NowCred consolida-se como uma das consultorias mais seguras do Brasil, oferecendo FGTS, Consignado e Cartões com transparência total e processos 100% digitais.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="info-cnpj" style="padding: 80px 0; background: #ffffff; text-align: center;">
+    <div class="container">
+        <h2 style="color: #004aad; font-size: 38px; margin-bottom: 20px; font-weight: 900;">
+            NOSSA <span style="color: #c5a040;">HISTÓRIA</span>, SUA <span style="color: #004aad;">GLORIA</span>.
+        </h2>
+        <p style="max-width: 900px; margin: 0 auto 40px; line-height: 1.8; font-size: 18px; color: #555;">
+            Mais do que números, somos feitos de **trajetória, ética e resultados**. Conheça o caminho que trilhamos para nos tornarmos a sua maior parceira financeira.
+        </p>
+
+        <button id="btnSaibaMais" class="btn-premium">
+            DESCUBRA O LEGADO NOWCRED <i class="fas fa-history" style="margin-left:10px;"></i>
+        </button>
+
+        <div id="conteudoHistoria" style="display: none; margin-top: 60px; text-align: left; background: #fdfdfd; padding: 50px; border-radius: 25px; border: 1px solid #eee; box-shadow: 0 25px 50px rgba(0,0,0,0.1);">
+            
+            <div class="timeline-viva">
+                <div class="item-viva" style="margin-bottom: 50px; position: relative; padding-left: 40px;">
+                    <div style="position: absolute; left: 0; top: 0; color: #c5a040; font-size: 24px;"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3 style="color: #004aad; font-size: 24px; margin-bottom: 10px;">2017: O BERÇO EM SÃO PAULO</h3>
+                    <p style="font-size: 17px; line-height: 1.7; color: #444;">
+                        Tudo começou em **18 de dezembro de 2017**, no pulsante bairro de **Santana, São Paulo**. Nascemos como a **Now Cred Promotora de Vendas (CNPJ 29.288.999/0001-06)**. Com garra e visão, mergulhamos no setor de inteligência cadastral, construindo a base de confiança e segurança que hoje protege cada operação dos nossos clientes.
+                    </p>
+                </div>
+
+                <div class="item-viva" style="margin-bottom: 50px; position: relative; padding-left: 40px;">
+                    <div style="position: absolute; left: 0; top: 0; color: #004aad; font-size: 24px;"><i class="fas fa-chart-line"></i></div>
+                    <h3 style="color: #004aad; font-size: 24px; margin-bottom: 10px;">2018 - 2021: A VOZ DO CLIENTE</h3>
+                    <p style="font-size: 17px; line-height: 1.7; color: #444;">
+                        Não queríamos apenas processar dados; queríamos **transformar vidas**. Evoluímos para uma consultoria financeira completa. Durante esses anos, nos consolidamos como o porto seguro para quem busca crédito justo, transparente e sem as amarras da burocracia tradicional.
+                    </p>
+                </div>
+
+                <div class="item-viva" style="position: relative; padding-left: 40px;">
+                    <div style="position: absolute; left: 0; top: 0; color: #c5a040; font-size: 24px;"><i class="fas fa-rocket"></i></div>
+                    <h3 style="color: #004aad; font-size: 24px; margin-bottom: 10px;">2022: O SALTO NACIONAL</h3>
+                    <p style="font-size: 17px; line-height: 1.7; color: #444;">
+                        O orgulho paulista cruzou fronteiras! Em **04 de fevereiro de 2022**, fundamos a **Nowcred Soluções Ltda (CNPJ 45.162.585/0001-84)** em Campina Grande, PB. Unimos a experiência do Sudeste com a força do Nordeste para criar uma rede de soluções financeiras que hoje abraça todo o Brasil. 
+                    </p>
+                    <div style="margin-top: 30px; padding: 20px; background: #004aad; color: white; border-radius: 10px; font-weight: bold; text-align: center;">
+                        "Da fundação em Santana para o Brasil inteiro: Somos a NowCred, sua parceira de confiança."
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="hero">
+        <header class="navbar container">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i> <span>NowCred</span>
+            </div>
+            <div class="social-top">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </header>
+
+        <div class="container hero-flex">
+            <div class="hero-text">
+                <h1>Conheça todas as nossas <span>soluções financeiras!</span></h1>
+                <div class="hero-btns">
+                    <a href="#formulario-final" class="btn-white">Solicitar uma proposta</a>
+                    <a href="https://wa.me/5511962733903" class="btn-gold-wpp" target="_blank">Chamar no Whatsapp! <i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+          <div class="hero-simulador">
+            <div class="card-simulacao">
+                <h3>Faça uma simulação!</h3>
+                
+                <div class="input-block">
+                    <label>De quanto você precisa?</label>
+                    <input type="range" id="vRange" min="1000" max="50000" step="100" value="10000">
+                    <div class="labels"><span>R$ 1.000</span> <strong id="vTxt">R$ 10.000</strong> <span>R$ 50.000</span></div>
+                </div>
+
+                <div class="input-block">
+                    <label>Escolha um prazo:</label>
+                    <input type="range" id="pRange" min="24" max="84" step="1" value="24">
+                    <div class="labels"><span>24 meses</span> <strong id="pTxt">24 meses</strong> <span>84 meses</span></div>
+                </div>
+
+                <div class="res-destaque">
+                    <p>Em <span id="resMeses">24</span> meses de:</p>
+                    <h2 id="resValor">R$ 516,76 *</h2>
+                    <small>Juros Máximo de 1,80% a.m</small>
+                </div>
+
+                <button class="btn-solicitar" oonclick="document.getElementById('formulario-final').scrollIntoView({behavior: 'smooth'})">Eu quero!</button>
+        </div>
+
+    </div>
+</section>
+   
+
+    <section class="objectives container">
+        <h2 class="title">AQUI VOCÊ PODE ALCANÇAR TODOS OS SEUS OBJETIVOS</h2>
+        <p class="subtitle">como reformar a casa, viajar ou organizar a sua vida financeira.</p>
+
+        <div class="options-grid">
+            <div class="opt-box"><i class="fas fa-hand-holding-usd"></i><p>Crédito <br><strong>Consignado</strong></p></div>
+            <div class="opt-box"><i class="fas fa-credit-card"></i><p>Cartão de Crédito <br><strong>Consignado</strong></p></div>
+            <div class="opt-box"><i class="fas fa-piggy-bank"></i><p>Antecipação FGTS <br><strong>Saque Aniversário</strong></p></div>
+            <div class="opt-box"><i class="fas fa-mobile-alt"></i><p>Abertura <br><strong>Conta Digital</strong></p></div>
+            <div class="opt-box"><i class="fas fa-wallet"></i><p>Empréstimo <br><strong>Pessoal</strong></p></div>
+            <div class="opt-box"><i class="fas fa-shield-alt"></i><p>Seguro <br><strong>de Vida</strong></p></div>
+        </div>
+        <button class="btn-simule-central" onclick="document.getElementById('formulario-final').scrollIntoView({behavior: 'smooth'})">SIMULE O SEU CRÉDITO <i class="fas fa-calculator"></i></button>
+    </section>
+
+    <section class="steps">
+        <div class="container">
+            <h2 class="white-title">SÃO APENAS 4 PASSOS PARA CONQUISTAR O SEU CRÉDITO:</h2>
+            <p class="gold-subtitle">Simplificamos o processo, agora é rápido, fácil e sem burocracia</p>
+            
+            <div class="steps-flex">
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-desktop"></i></div>
+                    <h3>CADASTRO</h3>
+                    <p>Primeiro, preencha os campos com seu convênio, nome, telefone e CPF.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-dollar-sign"></i></div>
+                    <h3>VALOR</h3>
+                    <p>Depois você escolhe o valor que melhor se encaixa no seu orçamento.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-university"></i></div>
+                    <h3>BANCO</h3>
+                    <p>Então, nós encontramos os bancos com as melhores taxas.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-icon"><i class="fas fa-file-alt"></i></div>
+                    <h3>DOCUMENTOS</h3>
+                    <p>Enfim, você envia os documentos necessários e aguarda o nosso contato.</p>
+                </div>
+            </div>
+            <button class="btn-simule-central" onclick="document.getElementById('formulario-final').scrollIntoView({behavior: 'smooth'})">SIMULE O SEU CRÉDITO <i class="fas fa-calculator"></i></button>
+        </div>
+    </section>
+
+    <footer class="footer" id="formulario-final">
+        <div class="container footer-grid">
+            <div class="contact-card">
+                <h3>COMO PODEMOS AJUDAR VOCÊ?</h3>
+                <div class="info-line"><i class="far fa-clock"></i> Seg a Sex, das 9h as 18h00</div>
+                <div class="info-line"><i class="fas fa-phone-alt"></i> (11) 96273-3903</div>
+                <div class="info-line"><i class="far fa-envelope"></i> nowcred.revolution@consegcred.com.br</div>
+                <div class="info-line"><i class="fas fa-map-marker-alt"></i> R. Padre Clemente Henrique Moussier, 57 - Santana, São Paulo - SP</div>
+                
+                <div class="nowcred-logo-footer">
+                    <i class="fas fa-chart-line"></i> NowCred
+                </div>
+            </div>
+
+            <div class="form-container">
+                <h3>Faça sua Simulação Agora</h3>
+                <form>
+                    <input type="text" placeholder="Seu Nome Completo" required>
+                    <input type="email" placeholder="Seu E-mail" required>
+                    <input type="tel" placeholder="Seu WhatsApp (com DDD)" required>
+                    <select required>
+                        <option value="">Qual crédito você precisa?</option>
+                        <option value="consignado">Consignado</option>
+                        <option value="fgts">FGTS</option>
+                        <option value="pessoal">Pessoal</option>
+                    </select>
+                    <button type="submit" class="btn-submit">Enviar Pedido</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="map-box">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.102664724915!2d-46.6346747!3d-23.504107!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce588496739775%3A0xb157a3e74c0b62b7!2sR.%20Pe.%20Clemente%20Henrique%20Moussier%2C%2057%20-%20Santana%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2002011-060!5e0!3m2!1spt-BR!2sbr!4v1700000000000" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511962733903" class="wpp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<section class="about-nowcred" id="sobre">
+    <div class="container about-grid">
+        <div class="about-info">
+            <h2 class="section-title">CONHEÇA A <span>NOWCRED</span></h2>
+            <p class="highlight-text">Tradição e Modernidade em Soluções Financeiras.</p>
+            
+            <p class="description">
+                A <strong>NowCred</strong> é uma consultoria especializada em viabilizar o fôlego financeiro que você precisa. Com uma trajetória sólida iniciada em 2017, nos tornamos referência em agilidade e transparência no mercado de crédito nacional.
+            </p>
+
+            <div class="cnpj-cards">
+                <div class="cnpj-box">
+                    <div class="badge">Sede Matriz</div>
+                    <h4>São Paulo - SP</h4>
+                    <p><strong>Now Cred Promotora de Vendas</strong></p>
+                    <p class="cnpj-number">CNPJ: 29.288.999/0001-06</p>
+                    <small>Fundada em 18/12/2017</small>
+                </div>
+
+                <div class="cnpj-box">
+                    <div class="badge">Expansão</div>
+                    <h4>Campina Grande - PB</h4>
+                    <p><strong>Nowcred Soluções Ltda</strong></p>
+                    <p class="cnpj-number">CNPJ: 45.162.585/0001-84</p>
+                    <small>Constituída em 04/02/2022</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-stats">
+            <div class="stat-card">
+                <i class="fas fa-history"></i>
+                <h3>+8 Anos</h3>
+                <p>De experiência no mercado de cobrança e crédito.</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>100% Seguro</h3>
+                <p>Processos validados e informações cadastrais protegidas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<style>
+    .btn-premium {
+        background: linear-gradient(135deg, #004aad 0%, #002d6b 100%);
+        color: #ffffff;
+        border: 2px solid #c5a040;
+        padding: 22px 50px;
+        border-radius: 50px;
+        font-size: 20px;
+        font-weight: 900;
+        letter-spacing: 1px;
+        cursor: pointer;
+        box-shadow: 0 15px 35px rgba(0, 74, 173, 0.4);
+        transition: all 0.4s ease;
+        text-transform: uppercase;
+        animation: pulsoOrgulho 2s infinite;
+    }
+
+    @keyframes pulsoOrgulho {
+        0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 160, 64, 0.7); }
+        70% { transform: scale(1.03); box-shadow: 0 0 0 20px rgba(197, 160, 64, 0); }
+        100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 160, 64, 0); }
+    }
+
+    .btn-premium:hover {
+        background: #c5a040;
+        color: #002d6b;
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+</style>
+
+<script>
+    document.getElementById('btnSaibaMais').onclick = function() {
+        var historia = document.getElementById('conteudoHistoria');
+        
+        if (historia.style.display === "none") {
+            historia.style.display = "block";
+            this.innerHTML = 'FECHAR NOSSA JORNADA <i class="fas fa-chevron-up"></i>';
+            historia.scrollIntoView({ behavior: 'smooth' });
+        } else {
+            historia.style.display = "none";
+            this.innerHTML = 'DESCUBRA O LEGADO NOWCRED <i class="fas fa-history" style="margin-left:10px;"></i>';
+        }
+    };
+</script>
+
+<div id="conteudoHistoria" style="display: none; margin-top: 50px;">
+    <div class="historia-container" style="display: grid; gap: 30px; padding: 20px;">
+        
+        <div class="card-viva" style="background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%); border-left: 6px solid #c5a040; padding: 30px; border-radius: 15px; shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.3s;">
+            <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                <div style="background: #c5a040; color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-right: 20px; box-shadow: 0 5px 15px rgba(197, 160, 64, 0.4);">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h3 style="color: #004aad; font-size: 24px; font-weight: 800; margin: 0;">2017: O BERÇO EM SÃO PAULO</h3>
+            </div>
+            <p style="font-size: 17px; line-height: 1.8; color: #444; margin: 0;">
+                Tudo começou em **18 de dezembro de 2017**, no pulsante bairro de **Santana, São Paulo**. Nascemos como a **Now Cred Promotora de Vendas (CNPJ 29.288.999/0001-06)**. Com garra e visão, mergulhamos no setor de inteligência cadastral, construindo a base de confiança e segurança que hoje protege cada operação dos nossos clientes.
+            </p>
+        </div>
+
+        <div class="card-viva" style="background: linear-gradient(135deg, #ffffff 0%, #f0f4f8 100%); border-left: 6px solid #004aad; padding: 30px; border-radius: 15px; shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.3s;">
+            <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                <div style="background: #004aad; color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-right: 20px; box-shadow: 0 5px 15px rgba(0, 74, 157, 0.4);">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 style="color: #004aad; font-size: 24px; font-weight: 800; margin: 0;">2018 - 2021: A VOZ DO CLIENTE</h3>
+            </div>
+            <p style="font-size: 17px; line-height: 1.8; color: #444; margin: 0;">
+                Não queríamos apenas processar dados; queríamos **transformar vidas**. Evoluímos para uma consultoria financeira completa. Durante esses anos, nos consolidamos como o porto seguro para quem busca crédito justo, transparente e sem as amarras da burocracia tradicional.
+            </p>
+        </div>
+
+        <div class="card-viva" style="background: linear-gradient(135deg, #ffffff 0%, #fdf9f0 100%); border-left: 6px solid #c5a040; padding: 30px; border-radius: 15px; shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.3s;">
+            <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                <div style="background: #c5a040; color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-right: 20px; box-shadow: 0 5px 15px rgba(197, 160, 64, 0.4);">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3 style="color: #004aad; font-size: 24px; font-weight: 800; margin: 0;">2022: O SALTO NACIONAL</h3>
+            </div>
+            <p style="font-size: 17px; line-height: 1.8; color: #444; margin: 0;">
+                O orgulho paulista cruzou fronteiras! Em **04 de fevereiro de 2022**, fundamos a **Nowcred Soluções Ltda (CNPJ 45.162.585/0001-84)** em Campina Grande, PB. Unimos a experiência do Sudeste com a força do Nordeste para criar uma rede de soluções financeiras que hoje abraça todo o Brasil.
+            </p>
+        </div>
+
+        <div style="background: #004aad; color: white; padding: 25px; border-radius: 12px; text-align: center; font-size: 20px; font-weight: 700; margin-top: 10px; box-shadow: 0 10px 25px rgba(0, 74, 173, 0.3);">
+            "Da fundação em Santana para o Brasil inteiro: Somos a NowCred, sua parceira de confiança."
+        </div>
+
+    </div>
+</div>
+
+<style>
+    /* Efeito de destaque nos cards ao passar o mouse */
+    .card-viva:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1) !important;
+        border-left-width: 10px !important;
+    }
+</style>
+
+<section class="topo-site">
+    <div id="particles-background"></div> <div class="container hero-flex" style="position: relative; z-index: 2;">
+        </div>
+</section>
+
+
+
+<div id="splash-screen">
+    <div class="splash-content">
+        <div class="logo-wrapper">
+             <img src="https://www.freeiconspng.com/uploads/business-finances-visa-card-icon-25.png" id="logo-nowcred" alt="Now Cred">
+             <h1 class="logo-text">NOW<span>CRED</span></h1>
+        </div>
+        
+        <div class="loader-container">
+            <div class="loader-bar"></div>
+        </div>
+        <p class="loading-text">Conectando ao seu crédito...</p>
+    </div>
+</div>
+
+<div id="welcome-alert">
+    <span>✨ Bem-vindo à Now Cred!!!</span>
+</div>
+
+<section class="footer-autoridade">
+    <div class="footer-grid">
+        <div class="footer-box" data-aos="fade-up">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Segurança Bancária</h3>
+            <p>Utilizamos criptografia de ponta a ponta (SSL) para garantir que seus dados e operações estejam 100% protegidos contra qualquer fraude.</p>
+        </div>
+        <div class="footer-box" data-aos="fade-up" data-aos-delay="200">
+            <i class="fas fa-check-circle"></i>
+            <h3>Transparência Total</h3>
+            <p>Sem taxas escondidas. Nossa parceria é baseada na ética e clareza em cada contrato, do simulador à liberação do crédito.</p>
+        </div>
+        <div class="footer-box" data-aos="fade-up" data-aos-delay="400">
+            <i class="fas fa-user-lock"></i>
+            <h3>Privacidade de Dados</h3>
+            <p>Estamos em total conformidade com a LGPD. Sua privacidade é nossa prioridade absoluta dentro de todo o ecossistema Now Cred.</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Now Cred Soluções Financeiras - Instituição Autorizada e Segura</p>
+    </div>
+</section>
+
+<a href="https://www.instagram.com/nowcredpromotora?igsh=MXB5MXcwZGdlaXF4dQ==" 
+   target="_blank" 
+   rel="noopener noreferrer" 
+   class="social-icon instagram">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<header class="header-topo">
+    <div class="container-topo">
+        <div class="logo-area">
+            </div>
+        <div class="social-area">
+            <a href="https://www.instagram.com/nowcredpromotora?igsh=MXB5MXcwZGdlaXF4dQ==" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="botao-insta-topo">
+                <i class="fab fa-instagram"></i> <span>Siga a Now Cred</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
